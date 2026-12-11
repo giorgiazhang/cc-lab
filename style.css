@@ -34,3 +34,19 @@ h2 {
 h3 {
   font-size: 1.25rem;
 }
+#central-park canvas {
+  max-width: 100%;          /* never wider than the column */
+  height: auto !important;  /* p5 writes the height into a style="" attribute; this overrides it */
+  display: block;
+  margin: 1rem auto;
+}
+let reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+function setup() {
+  let canvas = createCanvas(400, 400);
+  canvas.parent("sketch-holder");
+
+  if (reduceMotion) {
+    frameRate(6); // slow it way down (or use noLoop() to show one still frame)
+  }
+}
