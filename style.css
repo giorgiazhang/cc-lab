@@ -50,3 +50,51 @@ function setup() {
     frameRate(6); // slow it way down (or use noLoop() to show one still frame)
   }
 }
+header,
+main {
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+}
+
+nav a[aria-current="page"] {
+  text-decoration-thickness: 0.15em;
+}
+
+a:focus-visible {
+  outline: 3px solid #24584a;
+  outline-offset: 4px;
+}
+
+.project img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 1.5rem;
+}
+
+.project-grid a {
+  display: block;
+}
+
+.project-grid img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+}
+.project .ruby-image {
+  width: 100%;
+  max-width: 28rem;
+  height: auto;
+}
